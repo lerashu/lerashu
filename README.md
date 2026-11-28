@@ -1,31 +1,31 @@
-# Hi, I'm Rashad Sujayev
+# Rashad Sujayev
 
-## iOS Developer | SwiftUI
+### iOS Developer · Swift · SwiftUI
 
-I build native Apple platform experiences with Swift and SwiftUI. My current focus is creating practical, polished apps for iPhone, Apple Watch, and widgets.
+I build native apps for Apple platforms, with a focus on clear interfaces and useful everyday experiences. My current project is **PushOrPull**, a fitness and nutrition app for iPhone, Apple Watch, and widgets.
 
-### Featured project
+## Featured project
 
-[**PushOrPull**](https://github.com/lerashu/PushOrPull)  
-A fitness and nutrition companion built with SwiftUI for iPhone, Apple Watch, and widgets.
+### [PushOrPull](https://github.com/lerashu/PushOrPull)
 
-- Training plans, meal planning, and progress tracking
-- HealthKit step and active energy data
-- Apple Watch, widgets, and Apple Maps integration
-- Localized in English, Turkish, Russian, Arabic, Spanish, Italian, and Azerbaijani
+A SwiftUI app that brings training, nutrition, and progress tracking together.
 
-### Areas of focus
+- Training plans for home, dumbbells, and the gym
+- Meal planning, recipes, and progress tracking
+- HealthKit step and active energy display
+- Apple Watch, widgets, and Apple Maps gym discovery
+- Seven languages: English, Turkish, Russian, Arabic, Spanish, Italian, and Azerbaijani
+
+**Review the [source and project details](https://github.com/lerashu/PushOrPull).** The public repository is for source review and currently omits large runtime image assets, so it is not a complete ready-to-build package.
+
+## Focus
 
 - Swift and SwiftUI
-- iOS app architecture and interface development
-- HealthKit, widgets, and Apple Watch
-- Localization and accessibility-minded product design
+- Native iOS interface development
+- Apple platform integrations: HealthKit, Watch, widgets, and Maps
+- Localization
 
-### Contact
+## Contact
 
-- Email: [sucayevr@gmail.com](mailto:sucayevr@gmail.com)
-- LinkedIn: [linkedin.com/in/resadsucayev](https://linkedin.com/in/resadsucayev)
-
----
-
-Thanks for stopping by. Feel free to explore my repositories and reach out about iOS projects.
+- [Email](mailto:sucayevr@gmail.com)
+- [LinkedIn](https://linkedin.com/in/resadsucayev)
